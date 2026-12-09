@@ -742,7 +742,7 @@ legend{font-size:.82rem;color:var(--muted);padding:0;margin-bottom:.35rem}
     document.getElementById('done-who').textContent = name;
     document.getElementById('done-msg').textContent = attend === 'no'
       ? 'هنوحش فيك، وشكرًا إنك رديت علينا.'
-      : (n === 0 ? 'هنسجّل حضورك من غير مرافق.' : (n === 1 ? 'هنسجّل حضورك مع مرافق واحد.' : 'هنسجّل حضورك مع ' + n + ' مرافقين.'));
+      : (n === 0 ? 'هنسجّل حضورك من غير مرافق.' : (n === 1 ? 'هنسجّل حضورك مع مرافق واحد.' : 'هنسجّل حضورك مع ' + ar(n) + ' مرافقين.'));
     form.hidden = true; done.hidden = false;
     done.querySelector('button').focus();
   });
